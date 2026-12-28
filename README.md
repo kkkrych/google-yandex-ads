@@ -26,18 +26,16 @@
 
 ## Установка
 
-Замените `ЛОГИН` на имя владельца этого репозитория.
-
 **Claude Code**
 
 ```bash
-git clone https://github.com/ЛОГИН/google-yandex-ads ~/.claude/skills/google-yandex-ads
+git clone https://github.com/kkkrych/google-yandex-ads ~/.claude/skills/google-yandex-ads
 ```
 
 **Codex**
 
 ```bash
-git clone https://github.com/ЛОГИН/google-yandex-ads ~/.agents/skills/google-yandex-ads
+git clone https://github.com/kkkrych/google-yandex-ads ~/.agents/skills/google-yandex-ads
 ```
 
 После установки перезапустите программу. Для расчётов нужен Python 3, дополнительные библиотеки не требуются.
